@@ -1,0 +1,64 @@
+{
+  "collections": {
+    "users": {
+        "schema": {
+            "email": "string",
+            "displayName": "string",
+            "completed_on_time": "number",
+            "completed_with_delay": "number",
+            "procrastination_rescued": "number",
+            "streak_days": "number",
+            "last_activity_date": "string",
+            "createdAt": "timestamp"
+        }
+    },
+    "tasks": {
+      "schema": {
+        "id": "string",
+        "userId": "string",
+        "title": "string",
+        "category": "string",
+        "urgency_score": "number",
+        "effort_score": "number",
+        "risk_level": "string",
+        "suggested_priority": "string",
+        "suggested_next_action": "string",
+        "micro_steps": "array",
+        "recommended_time_block": "string",
+        "explanation": "string",
+        "status": "string",
+        "date_created": "string",
+        "date_completed": "string",
+        "user_override_priority": "string",
+        "user_override_time_block": "string",
+        "user_notes": "string",
+        "deadline": "string"
+      },
+      "indexes": [
+        {
+          "fields": {
+            "userId": "asc",
+            "date_created": "desc"
+          }
+        }
+      ]
+    },
+    "rules": {
+      "schema": {
+        "id": "string",
+        "userId": "string",
+        "text": "string",
+        "enabled": "boolean",
+        "isDefault": "boolean"
+      },
+      "indexes": [
+        {
+          "fields": {
+            "userId": "asc",
+            "id": "asc"
+          }
+        }
+      ]
+    }
+  }
+}
